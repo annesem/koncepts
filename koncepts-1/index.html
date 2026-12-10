@@ -2,7 +2,7 @@
 <html lang="lv">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=1440">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PROFAMAP · koncepts 1</title>
 <meta name="claude:search" content="Interaktīvs PROFAMAP sākumlapas koncepts: veselības un skaistuma speciālistu platforma Latvijā. Gaišs krēmīgs fons, tumši zilganzaļi akcenti, animēti bloki, karte ar speciālistiem un foto karuselis. Vietnes prototips, ko var ritināt un klikšķināt.">
 
@@ -77,6 +77,18 @@ a{color:#3E220C;text-decoration:none}a:hover{opacity:.85}
 </style>
 
 <style>html,body{margin:0} body{min-width:1200px}</style>
+<style>
+@media (max-width:760px){
+ body{min-width:0!important}
+ nav[aria-label="Galvenā navigācija"]{display:none!important}
+ section[aria-label="Platformas ieskats"]>div[style*="margin: 0 -260px"]{margin:0!important;justify-content:flex-start!important;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px;-webkit-overflow-scrolling:touch}
+ section[aria-label="Platformas ieskats"]>div[style*="margin: 0 -260px"]>*{flex:none;scroll-snap-align:center}
+ div[style*="flex: 1 1 520px"]{flex-direction:column!important;align-items:stretch!important}
+ figure[style*="display: flex; gap: 20px"]{flex-direction:column!important}
+ div[style*="padding: 56px"]{padding:28px!important}
+ section[style*="padding: 100px 24px"],section[style*="padding: 96px 24px"],section[style*="padding: 120px 24px"]{padding-top:56px!important;padding-bottom:56px!important}
+}
+</style>
 </head>
 <body>
 
