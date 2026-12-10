@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>PROFAMAP · koncepts 2</title>
+<meta name="claude:search" content="Interaktīvs PROFAMAP sākumlapas koncepts ar foto galveni un tumši zilganzaļu krāsu tēmu. Animētas kartītes, karte ar speciālistiem, dibinātājas citāts un partneru saraksts. Vietnes prototips, ko var ritināt un klikšķināt.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,400&amp;family=Inter:wght@400;500;600&amp;family=Josefin+Sans:wght@400;600&amp;family=Italiana&amp;family=Montserrat:wght@600;700&amp;family=Cormorant+Garamond:ital,wght@1,500&amp;family=Syne:wght@700&amp;family=DM+Serif+Display&amp;family=Space+Grotesk:wght@500&amp;display=swap">
+<style>
+body{margin:0;background:#FAF8F4;font-optical-sizing:auto}
+a{color:#0C2D35;text-decoration:none}a:hover{color:#B08A3E}
+.ax-pulse{animation:axPulse 2.4s ease-out infinite}
+@keyframes axPulse{0%{box-shadow:0 0 0 0 rgba(47,127,134,.55)}70%,100%{box-shadow:0 0 0 12px rgba(47,127,134,0)}}
+.ax-flow{height:2px;background:repeating-linear-gradient(90deg,#97A7A9 0 3px,transparent 3px 7px);animation:axFlow .8s linear infinite}
+@keyframes axFlow{to{background-position:14px 0}}
+.ax-float{animation:axFloat 2.6s ease-in-out infinite alternate}
+@keyframes axFloat{to{transform:translateY(-5px)}}
+.ax-check{animation:axPop 4s ease infinite}.ax-card{animation:axUp 4s ease infinite}
+@keyframes axPop{0%,35%{transform:scale(0);opacity:0}45%{transform:scale(1.2);opacity:1}52%,90%{transform:scale(1);opacity:1}100%{transform:scale(0);opacity:0}}
+@keyframes axUp{0%,45%{transform:translateY(10px);opacity:0}58%,90%{transform:none;opacity:1}100%{transform:translateY(-4px);opacity:0}}
+.ax-scan{position:absolute;left:0;right:0;height:22px;background:linear-gradient(180deg,rgba(176,138,62,0),rgba(176,138,62,.28),rgba(176,138,62,0));animation:axScan 4.5s ease-in-out infinite}
+@keyframes axScan{0%{top:-22px;opacity:0}8%{opacity:1}40%{top:100%;opacity:1}45%,100%{top:100%;opacity:0}}
+.ax-nudge{animation:axNudge 4.5s ease-in-out infinite}
+@keyframes axNudge{0%,38%{transform:none;opacity:.4}48%{transform:translateX(6px);opacity:1}60%,100%{transform:none;opacity:.4}}
+.ax-badge{animation:axBadge 4.5s ease infinite}
+@keyframes axBadge{0%,50%{transform:scale(.6);opacity:0}60%{transform:scale(1.12);opacity:1}66%,94%{transform:scale(1);opacity:1}100%{opacity:0}}
+.ax-grow{animation:axGrow 4.5s ease infinite;transform-origin:left}
+@keyframes axGrow{0%,62%{transform:scaleX(0)}78%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.ax-hl{animation:axHl 6s ease-in-out infinite;opacity:.55}
+@keyframes axHl{0%,4%{transform:none;opacity:.55;box-shadow:none}10%,28%{transform:translateY(-3px) scale(1.02);opacity:1;box-shadow:0 10px 22px rgba(12,45,53,.14)}36%,100%{transform:none;opacity:.55;box-shadow:none}}
+.hero-img{-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 98%);mask-image:linear-gradient(180deg,#000 62%,transparent 98%)}
+.mq{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq-t{animation:mq 38s linear infinite}.mq:hover .mq-t{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.mq-t{animation:none!important}[class*="ax-"]{animation:none!important;opacity:1!important;transform:none!important}}
+</style>
+
+<style>html,body{margin:0} body{min-width:1200px}</style>
+</head>
+<body>
+
+<div style="background: #FAF8F4; color: #0C2D35; font-family: Inter, system-ui, sans-serif; font-size: 15px; line-height: 1.5; overflow: hidden">
+
+  <!-- HERO -->
+  <section style="position: relative; min-height: 860px; display: flex; flex-direction: column; color: #FAF8F4; background: #071F25; overflow: hidden">
+    <img src="assets/76daa7c912ab13271cdd99a2670bdec5.jpg" alt="" class="hero-img" style="position: absolute; top: 0; left: 0; width: 115%; max-width: none; height: auto">
+    <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,31,37,0) 0%, rgba(7,31,37,0.08) 28%, rgba(9,36,43,0.55) 52%, rgba(7,31,37,0.88) 70%, #071F25 92%); pointer-events: none"></div>
+
+    <header style="position: relative; margin: 14px auto 0; width: min(860px, calc(100% - 32px)); background: #FAF8F4; border-radius: 999px; padding: 6px 6px 6px 18px; box-sizing: border-box; display: flex; align-items: center; justify-content: space-between; gap: 16px; color: #0C2D35; flex-wrap: wrap">
+      <a href="#" style="display: flex; align-items: center; gap: 7px" aria-label="PROFAMAP sākumlapa">
+        <img src="assets/bd17cecdb967b0537a76fe6f36e51e40.svg" alt="Profamap" style="display: block; height: 26px; width: auto">
+      </a>
+      <nav aria-label="Galvenā navigācija" style="display: flex; gap: 20px; font-size: 13px; flex-wrap: wrap">
+        <a href="#">Karte</a><a href="#">Speciālisti</a><a href="#">Kursi</a><a href="#">Ziņas</a><a href="#">Par mums</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 4px">
+        <a href="#" style="font-size: 13px; padding: 9px 14px; border-radius: 999px; display: flex; align-items: center; gap: 6px">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>Pieslēgties</a>
+        <a href="#" style="font-size: 13px; padding: 9px 16px; border-radius: 999px; background: #0C2D35; color: #FAF8F4">Pievienoties</a>
+      </div>
+    </header>
+
+    <div style="position: relative; margin-top: auto; padding: 120px 24px 56px; text-align: center; display: flex; flex-direction: column; align-items: center">
+      <p style="margin: 0 0 22px; display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px 4px 4px; border-radius: 999px; background: rgba(250,248,244,0.16); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 12.5px; color: #FAF8F4"><span style="padding: 2px 9px; border-radius: 999px; background: #0C2D35; font-size: 11px">Jauns</span>300+ verificēti speciālisti kartē</p>
+      <h1 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 300; font-size: clamp(44px, 5.2vw, 70px); line-height: 1.02; letter-spacing: -0.015em; max-width: 13ch">Vieta, kur aug profesionālā vērtība.</h1>
+      <p style="margin: 22px 0 0; font-size: 15px; line-height: 1.6; color: rgba(250,248,244,0.85); max-width: 58ch">No speciālista meklēšanas līdz kursiem un sadarbībai: PROFAMAP savieno klientus, speciālistus un nozares organizācijas vienā profesionālā vidē.</p>
+      <form role="search" aria-label="Meklēt speciālistu" style="margin-top: 34px; width: min(780px, 100%); box-sizing: border-box; background: #FFFFFF; border-radius: 999px; padding: 8px 8px 8px 14px; box-shadow: 0 24px 60px rgba(7,31,37,0.28); display: flex; align-items: center; gap: 4px; flex-wrap: wrap; color: #0C2D35; text-align: left">
+        <label style="flex: 1.4 1 220px; display: flex; align-items: center; gap: 12px; padding: 8px 14px; border-radius: 999px; cursor: text">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0C2D35" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+          <span style="display: flex; flex-direction: column; min-width: 0; flex: 1"><b style="font-size: 12.5px; font-weight: 600">Ko?</b><input type="text" placeholder="Speciālists, pakalpojums vai kurss" style="all: unset; font-size: 15px; color: #0C2D35; padding-top: 2px; width: 100%"></span>
+        </label>
+        <span aria-hidden="true" style="width: 1px; height: 40px; background: rgba(12,45,53,0.14)"></span>
+        <label style="flex: 1 1 180px; display: flex; align-items: center; gap: 12px; padding: 8px 14px; border-radius: 999px; cursor: text">
+          <svg width="15" height="18" viewBox="-6 -6 77 90" style="overflow: visible" fill="none" stroke="#0C2D35" aria-hidden="true"><path d="M31.1826 0.0683594C34.3916 -0.239347 39.1907 0.531586 42.252 1.52148C45.9297 2.68332 49.3242 4.5737 52.2422 7.06543C58.0723 11.4253 62.3331 17.7685 64.0244 25.0947C64.421 26.5906 64.7034 28.117 64.8662 29.6611C65.4806 36.2378 63.9726 42.8399 60.5635 48.4971C59.6098 50.0891 58.3943 51.7137 57.2139 53.1465C56.0619 54.5452 54.6815 55.8835 53.3379 57.1865C52.9621 57.551 52.589 57.9129 52.2246 58.2725L44.9336 65.5215L37.4395 72.9951C37.1101 73.3254 36.781 73.6578 36.4512 73.9912C35.4639 74.9893 34.4711 75.9925 33.46 76.9404C32.5933 77.7529 30.9593 77.4181 30.3281 76.4697C30.0426 76.0409 29.904 75.5765 29.7627 75.1025C29.6983 74.8866 29.6335 74.6678 29.5537 74.4502C29.2617 73.6535 29.0122 72.8241 28.7617 71.9912C28.2118 70.1628 27.6552 68.3146 26.6289 66.7441C25.4356 64.9715 23.6353 64.2016 21.7891 63.4121C21.5006 63.2887 21.2105 63.1644 20.9219 63.0361C19.8691 62.5651 18.8359 62.0515 17.8252 61.4961C15.7913 60.3758 13.8814 59.043 12.1279 57.5205C5.3616 51.6311 0.715744 42.9318 0.0654297 33.9326C-0.518834 25.8451 2.83201 17.6255 8.10938 11.583C13.9302 4.78689 22.2525 0.633626 31.1826 0.0683594Z" stroke-width="1.85" vector-effect="non-scaling-stroke" stroke-linejoin="round"></path><circle cx="32.6426" cy="32.7109" r="14.2227" stroke-width="1.85" vector-effect="non-scaling-stroke"></circle></svg>
+          <span style="display: flex; flex-direction: column; min-width: 0; flex: 1"><b style="font-size: 12.5px; font-weight: 600">Kur?</b><input type="text" placeholder="Valsts vai pilsēta" style="all: unset; font-size: 15px; color: #0C2D35; padding-top: 2px; width: 100%"></span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0C2D35" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+        </label>
+        <button type="button" style="all: unset; cursor: pointer; display: flex; align-items: center; gap: 8px; height: 56px; padding: 0 26px; border-radius: 999px; background: #0C2D35; color: #FAF8F4; font-size: 14.5px; font-weight: 500; box-shadow: inset 0 1px 0 rgba(255,255,255,0.12), 0 6px 14px rgba(7,31,37,0.3)">Meklēt
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+      </form>
+      <div style="display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; justify-content: center">
+        <a href="#" style="font-size: 13px; padding: 8px 15px; border-radius: 999px; background: #FFFFFF">Biorevitalizācija Rīgā</a>
+        <a href="#" style="font-size: 13px; padding: 8px 15px; border-radius: 999px; background: #FFFFFF">Mikropigmentācijas kursi</a>
+        <a href="#" style="font-size: 13px; padding: 8px 15px; border-radius: 999px; background: #FFFFFF">Zobu higiēnists tuvumā</a>
+      </div>
+      <a href="#" style="margin-top: 22px; font-size: 13px; color: #FFFFFF; text-decoration: underline; text-underline-offset: 3px">Esi speciālists? Pārņem savu profilu</a>
+    </div>
+    <div style="position: relative; display: flex; align-items: center; gap: 32px; padding: 26px 0 38px max(24px, calc((100% - 1180px) / 2)); color: rgba(250,248,244,0.82)">
+      <div style="display: flex; flex-direction: column; gap: 6px; flex: none; padding-right: 32px; border-right: 1px solid rgba(250,248,244,0.2)">
+        <span style="font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #D9C08A">Datu avots</span>
+        <img src="assets/ea59e10b91bfa3c30f9b783305122f73.png" alt="Veselības inspekcija" style="display: block; height: 30px; width: auto; opacity: .9">
+      </div>
+      <div class="mq" style="flex: 1; min-width: 0; overflow: hidden">
+        <div class="mq-t" style="display: flex; width: max-content">
+        <div class="mq-g" style="display: flex; align-items: center; gap: 56px; padding-right: 56px; flex: none">
+        <div style="text-align: center; font-family: 'Josefin Sans', sans-serif; font-weight: 600; font-size: 19px; letter-spacing: 0.3em; line-height: 1">LINDEN<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">skin lab</span></div>
+        <div style="text-align: center; font-family: Italiana, serif; font-size: 28px; line-height: 1">Sēla<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">spa &amp; masāža</span></div>
+        <div style="display: flex; align-items: center; gap: 8px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 16px; line-height: 1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 10c0-2 1.6-3 4-3s4 1 4 3c0 3-1.5 7-2.5 7S12 14 12 14s-.5 3-1.5 3S8 13 8 10z"></path></svg><span>Dzintara<br><span style="font-weight: 600; font-size: 11px; letter-spacing: 0.2em">ZOBI</span></span></div>
+        <div style="text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 26px; line-height: 1">Elīna V.<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">brow &amp; PMU</span></div>
+        <div style="text-align: center; font-family: Syne, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.08em; line-height: 1">KALNS<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">hair studio</span></div>
+        <div style="text-align: center; font-family: 'DM Serif Display', serif; font-size: 24px; line-height: 1">ĀDA<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">estētikas klīnika</span></div>
+        <div style="display: flex; align-items: center; gap: 7px; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 20px; line-height: 1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h8"></path></svg>vējš</div>
+        </div>
+        <div class="mq-g" aria-hidden="true" style="display: flex; align-items: center; gap: 56px; padding-right: 56px; flex: none">
+        <div style="text-align: center; font-family: 'Josefin Sans', sans-serif; font-weight: 600; font-size: 19px; letter-spacing: 0.3em; line-height: 1">LINDEN<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">skin lab</span></div>
+        <div style="text-align: center; font-family: Italiana, serif; font-size: 28px; line-height: 1">Sēla<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">spa &amp; masāža</span></div>
+        <div style="display: flex; align-items: center; gap: 8px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 16px; line-height: 1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M8 10c0-2 1.6-3 4-3s4 1 4 3c0 3-1.5 7-2.5 7S12 14 12 14s-.5 3-1.5 3S8 13 8 10z"></path></svg><span>Dzintara<br><span style="font-weight: 600; font-size: 11px; letter-spacing: 0.2em">ZOBI</span></span></div>
+        <div style="text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 26px; line-height: 1">Elīna V.<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">brow &amp; PMU</span></div>
+        <div style="text-align: center; font-family: Syne, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.08em; line-height: 1">KALNS<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">hair studio</span></div>
+        <div style="text-align: center; font-family: 'DM Serif Display', serif; font-size: 24px; line-height: 1">ĀDA<span style="display: block; font-family: Inter, sans-serif; font-size: 9.5px; letter-spacing: 0.16em; text-transform: uppercase; opacity: .75; margin-top: 3px">estētikas klīnika</span></div>
+        <div style="display: flex; align-items: center; gap: 7px; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 20px; line-height: 1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h8"></path></svg>vējš</div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREE PATHS -->
+  <section style="max-width: 1180px; margin: 0 auto; padding: 100px 24px 72px; text-align: center">
+    <h2 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: clamp(32px, 3vw, 42px); line-height: 1.1">Atrodi. Dalies. Attīsties.</h2>
+    <p style="margin: 12px 0 0; font-size: 13.5px; color: #36494C">Trīs iemesli būt PROFAMAP, neatkarīgi no stāža un sekotāju skaita.</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 8px; margin-top: 44px; text-align: left">
+      <div style="background: #F1ECE3; padding: 24px; min-height: 340px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+        <div style="height: 190px; display: grid; place-items: center" aria-hidden="true">
+          <div style="display: flex; flex-direction: column; align-items: center; gap: 10px">
+            <div style="display: flex; align-items: center; gap: 10px"><span class="ax-pulse" style="width: 26px; height: 26px; border-radius: 50%; background: #2F7F86"></span><span class="ax-flow" style="width: 36px"></span>
+              <span class="ax-float" style="width: 58px; height: 58px; border-radius: 14px; background: #FAF8F4; box-shadow: 0 8px 20px rgba(12,45,53,0.12); display: grid; place-items: center"><img src="assets/18cd9439d9c795d3a79e2613452c49be.svg" alt="" style="display: block; width: 30px; height: auto"></span>
+              <span class="ax-flow" style="width: 36px"></span><span class="ax-check" style="width: 26px; height: 26px; border-radius: 50%; background: #B08A3E; color: #FAF8F4; display: grid; place-items: center; font-size: 13px">✓</span></div>
+            <div class="ax-card" style="background: #FAF8F4; border-radius: 8px; padding: 10px 14px; font-size: 12px; display: flex; gap: 10px; align-items: center; box-shadow: 0 6px 16px rgba(12,45,53,0.08)"><span style="width: 30px; height: 30px; border-radius: 50%; background: #E7DCCB"></span><div><b style="font-weight: 500; display: block">Kosmetologs, Rīga</b><span style="color: #566A6D">Reģistrā · 2,1 km</span></div></div>
+          </div>
+        </div>
+        <div><h3 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: 22px">Atrodi</h3><p style="margin: 8px 0 0; font-size: 13px; color: #36494C">Klients atrod speciālistu pēc pakalpojuma, vietas un pārbaudīta statusa.</p></div>
+      </div>
+      <div style="background: #F1ECE3; padding: 24px; min-height: 340px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+        <div style="height: 190px; display: grid; place-items: center" aria-hidden="true">
+          <div style="display: flex; align-items: center; gap: 12px">
+            <div style="position: relative; overflow: hidden; width: 92px; height: 120px; background: #FAF8F4; border: 1px solid #E2D9CA; padding: 10px; box-sizing: border-box; display: grid; gap: 6px; align-content: start"><i class="ax-scan"></i><i style="height: 5px; background: #D7CEBF"></i><i style="height: 5px; width: 70%; background: #D7CEBF"></i><i style="height: 5px; background: #D7CEBF"></i><i style="height: 5px; width: 50%; background: #D7CEBF"></i><span style="font-size: 9px; color: #566A6D; margin-top: 8px">VI reģistrs</span></div>
+            <svg class="ax-nudge" width="40" height="12" viewBox="0 0 40 12" aria-hidden="true"><path d="M0 6h34M30 1l6 5-6 5" stroke="#97A7A9" fill="none" stroke-width="1.5"></path></svg>
+            <div style="background: #FAF8F4; border-radius: 8px; padding: 12px; width: 140px; box-shadow: 0 6px 16px rgba(12,45,53,0.08); font-size: 11.5px"><b style="font-weight: 500; display: block">Jūsu profils</b><span class="ax-badge" style="display: inline-block; margin-top: 8px; padding: 3px 8px; border-radius: 999px; background: #0C2D35; color: #FAF8F4; font-size: 10.5px">Verificēts</span><i class="ax-grow" style="display: block; height: 5px; background: #E7DCCB; margin-top: 10px"></i><i class="ax-grow" style="display: block; height: 5px; width: 60%; background: #E7DCCB; margin-top: 5px; animation-delay: .15s"></i></div>
+          </div>
+        </div>
+        <div><h3 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: 22px">Dalies</h3><p style="margin: 8px 0 0; font-size: 13px; color: #36494C">Speciālists pārņem profilu no reģistra, papildina to un dalās savā pieredzē.</p></div>
+      </div>
+      <div style="background: #F1ECE3; padding: 24px; min-height: 340px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px">
+        <div style="height: 190px; display: grid; place-items: center" aria-hidden="true">
+          <div style="display: grid; gap: 8px; width: 220px">
+            <div class="ax-hl" style="background: #FAF8F4; border-radius: 8px; padding: 10px 12px; font-size: 11.5px; display: flex; justify-content: space-between; gap: 8px"><span>Mikropigmentācijas meistarklase</span><b style="font-weight: 500; color: #B08A3E">22.07</b></div>
+            <div class="ax-hl" style="background: #FAF8F4; border-radius: 8px; padding: 10px 12px; font-size: 11.5px; display: flex; justify-content: space-between; gap: 8px; animation-delay: 2s"><span>Mārketinga pamati studijai</span><b style="font-weight: 500">24.07</b></div>
+            <div class="ax-hl" style="background: #FAF8F4; border-radius: 8px; padding: 10px 12px; font-size: 11.5px; display: flex; justify-content: space-between; gap: 8px; animation-delay: 4s"><span>Gatavošanās VI pārbaudei</span><b style="font-weight: 500">raksts</b></div>
+          </div>
+        </div>
+        <div><h3 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: 22px">Attīsties</h3><p style="margin: 8px 0 0; font-size: 13px; color: #36494C">Kursi, meistarklases un nozares ziņas, kas palīdz augt profesijā.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section style="background: #0C2D35 url(assets/16a83f51de001364c3828a43c394308c.jpg) center top / cover no-repeat; color: #FAF8F4">
+  <div style="max-width: 1180px; margin: 0 auto; padding: 96px 24px 104px">
+    <div style="text-align: center; display: flex; flex-direction: column; align-items: center">
+      <h2 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: clamp(32px, 3.2vw, 44px); line-height: 1.08">Atrodi tuvumā</h2>
+      <p style="margin: 12px 0 0; font-size: 14px; color: rgba(250,248,244,0.78); max-width: 54ch">Kopiena, kas aug katru dienu. Katram profilam redzams pārbaudes statuss, tāpēc izvēlies pēc saviem kritērijiem.</p>
+      <div style="width: min(920px, 100%); display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); margin-top: 44px; padding: 28px 0; border-top: 1px solid rgba(250,248,244,0.14); border-bottom: 1px solid rgba(250,248,244,0.14)">
+        <div style="padding: 4px 16px"><b style="display: block; font-family: 'Source Serif 4', serif; font-weight: 300; font-size: 50px; line-height: 1; color: #FAF8F4">4232</b><span style="display: block; margin-top: 8px; font-size: 13px; color: rgba(250,248,244,0.7)">speciālisti kartē</span></div>
+        <div style="padding: 4px 16px"><b style="display: block; font-family: 'Source Serif 4', serif; font-weight: 300; font-size: 50px; line-height: 1; color: #FAF8F4">300+</b><span style="display: block; margin-top: 8px; font-size: 13px; color: rgba(250,248,244,0.7)">verificēti profili</span></div>
+        <div style="padding: 4px 16px"><b style="display: block; font-family: 'Source Serif 4', serif; font-weight: 300; font-size: 50px; line-height: 1; color: #FAF8F4">1007</b><span style="display: block; margin-top: 8px; font-size: 13px; color: rgba(250,248,244,0.7)">organizācijas</span></div>
+        <div style="padding: 4px 16px"><b style="display: block; font-family: 'Source Serif 4', serif; font-weight: 300; font-size: 50px; line-height: 1; color: #FAF8F4">16+</b><span style="display: block; margin-top: 8px; font-size: 13px; color: rgba(250,248,244,0.7)">nozares jomas</span></div>
+      </div>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 48px">
+    <div style="display: flex; gap: 8px; flex-wrap: wrap; font-size: 13px">
+      <span style="padding: 8px 15px; border-radius: 999px; background: #FAF8F4; color: #0C2D35">Visi</span>
+      <span style="padding: 8px 15px; border-radius: 999px; background: rgba(250,248,244,0.1)">Kosmetoloģija</span>
+      <span style="padding: 8px 15px; border-radius: 999px; background: rgba(250,248,244,0.1)">Masāža</span>
+      <span style="padding: 8px 15px; border-radius: 999px; background: rgba(250,248,244,0.1)">Zobārstniecība</span>
+      <span style="padding: 8px 15px; border-radius: 999px; background: rgba(250,248,244,0.1)">Manikīrs un pedikīrs</span>
+      <span style="padding: 7px 14px; border-radius: 999px; border: 1px solid #B08A3E; color: #D9C08A; display: flex; align-items: center; gap: 6px"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"></path><path d="m9 12 2 2 4-4"></path></svg>Statuss: visi</span>
+    </div>
+      <a href="#" style="color: #FAF8F4; font-size: 13.5px; font-weight: 500; display: flex; align-items: center; gap: 6px; min-height: 44px">Atvērt pilnu karti
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+    <div style="margin-top: 20px; display: flex; flex-wrap: wrap; border-radius: 0; overflow: hidden; background: #FFFFFF; color: #0C2D35; box-shadow: 0 30px 60px rgba(0,0,0,0.25)">
+      <div style="flex: 1 1 340px; min-width: 0; padding: 10px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px; max-height: 540px; overflow-y: auto">
+        <p style="margin: 6px 10px 6px; font-size: 12px; color: #566A6D">6 rezultāti Rīgā</p>
+        <div data-loop="0" style="display: contents"></div>
+      </div>
+      <div style="flex: 2 1 560px; min-width: 0; position: relative; min-height: 540px; background: #E9E4DA; overflow: hidden">
+        <svg viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%" aria-hidden="true">
+          <rect width="800" height="540" fill="#E9E4DA"></rect>
+          <path d="M120 60c60-20 140 10 150 60s-60 80-130 70-90-110-20-130z" fill="#E2E2D0"></path>
+          <path d="M600 360c70-10 150 30 140 90s-110 70-160 40-50-120 20-130z" fill="#E2E2D0"></path>
+          <path d="M470 110c40-6 70 20 60 50s-60 30-80 10 0-56 20-60z" fill="#E2E2D0"></path>
+          <path d="M-20 500C180 440 250 330 340 280S520 150 820 110" stroke="#C7D9DA" stroke-width="54" fill="none"></path>
+          <g stroke="#FFFFFF" fill="none" stroke-linecap="round">
+            <path d="M0 200H800M0 320H340M420 380H800M140 0V540M300 0V240M520 0V540M680 0V540M0 90L380 230M440 260L800 470M220 540L420 300" stroke-width="7"></path>
+            <path d="M0 140H800M0 260H260M560 300H800M80 0V540M220 0V250M400 0V200M600 0V540M740 0V540M0 420H200M560 220H800M360 330L460 540M620 120L760 0" stroke-width="3"></path>
+          </g>
+          <g fill="#879799" font-family="Inter, sans-serif" font-size="12" letter-spacing="1">
+            <text x="430" y="210">CENTRS</text><text x="150" y="400">ĀGENSKALNS</text><text x="610" y="80">TEIKA</text><text x="690" y="300">PURVCIEMS</text>
+          </g>
+        </svg>
+        <div data-loop="1" style="display: contents"></div>
+        <div style="position: absolute; left: 14px; bottom: 14px; background: #FFFFFF; border-radius: 12px; padding: 10px 14px; box-shadow: 0 6px 16px rgba(12,45,53,0.12); display: flex; gap: 16px; font-size: 12px; color: #0C2D35; flex-wrap: wrap">
+          <span style="display: flex; align-items: center; gap: 6px"><img src="assets/e1a925ea79cafd717a020706e9686ec0.svg" alt="" style="width: 14px; height: auto">Speciālists</span>
+          <span style="display: flex; align-items: center; gap: 6px"><img src="assets/c13f460da572773266f2541e5ca8833a.svg" alt="" style="width: 14px; height: auto">Organizācija</span>
+          <span style="display: flex; align-items: center; gap: 6px"><img src="assets/f1703b5af9217f4806f6905a004eee96.svg" alt="" style="width: 14px; height: auto">Meistarklase</span>
+        </div>
+        <div style="position: absolute; right: 14px; bottom: 14px; display: flex; flex-direction: column; background: #FFFFFF; border-radius: 12px; box-shadow: 0 6px 16px rgba(12,45,53,0.12)">
+          <button type="button" aria-label="Pietuvināt" style="all: unset; width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer; font-size: 18px">+</button>
+          <button type="button" aria-label="Attālināt" style="all: unset; width: 44px; height: 44px; display: grid; place-items: center; cursor: pointer; font-size: 18px; border-top: 1px solid #E2D9CA">−</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- ECOSYSTEM -->
+  <section style="max-width: 1180px; margin: 0 auto; padding: 120px 24px 0; display: flex; gap: 48px; flex-wrap: wrap; align-items: center">
+    <div style="flex: 1 1 440px; min-width: 0; padding-left: 40px; box-sizing: border-box">
+      <h2 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: clamp(32px, 3.2vw, 44px); line-height: 1.08; letter-spacing: -0.01em; max-width: 14ch">Viena vide <em style="font-style: italic">visiem</em>, kas veido nozari.</h2>
+      <p style="margin: 22px 0 0; font-size: 16px; color: #36494C; max-width: 44ch">Klients atrod un salīdzina. Speciālists kļūst pamanāms un aug. Organizācija sasniedz savu auditoriju. Katrs gūst vērtību un rada to citiem.</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 28px; margin-top: 52px">
+        <div><svg width="23" height="27" viewBox="-6 -6 77 90" style="overflow: visible" fill="none" stroke="#0C2D35" aria-hidden="true"><path d="M31.1826 0.0683594C34.3916 -0.239347 39.1907 0.531586 42.252 1.52148C45.9297 2.68332 49.3242 4.5737 52.2422 7.06543C58.0723 11.4253 62.3331 17.7685 64.0244 25.0947C64.421 26.5906 64.7034 28.117 64.8662 29.6611C65.4806 36.2378 63.9726 42.8399 60.5635 48.4971C59.6098 50.0891 58.3943 51.7137 57.2139 53.1465C56.0619 54.5452 54.6815 55.8835 53.3379 57.1865C52.9621 57.551 52.589 57.9129 52.2246 58.2725L44.9336 65.5215L37.4395 72.9951C37.1101 73.3254 36.781 73.6578 36.4512 73.9912C35.4639 74.9893 34.4711 75.9925 33.46 76.9404C32.5933 77.7529 30.9593 77.4181 30.3281 76.4697C30.0426 76.0409 29.904 75.5765 29.7627 75.1025C29.6983 74.8866 29.6335 74.6678 29.5537 74.4502C29.2617 73.6535 29.0122 72.8241 28.7617 71.9912C28.2118 70.1628 27.6552 68.3146 26.6289 66.7441C25.4356 64.9715 23.6353 64.2016 21.7891 63.4121C21.5006 63.2887 21.2105 63.1644 20.9219 63.0361C19.8691 62.5651 18.8359 62.0515 17.8252 61.4961C15.7913 60.3758 13.8814 59.043 12.1279 57.5205C5.3616 51.6311 0.715744 42.9318 0.0654297 33.9326C-0.518834 25.8451 2.83201 17.6255 8.10938 11.583C13.9302 4.78689 22.2525 0.633626 31.1826 0.0683594Z" stroke-width="1.75" vector-effect="non-scaling-stroke" stroke-linejoin="round"></path><circle cx="32.6426" cy="32.7109" r="14.2227" stroke-width="1.75" vector-effect="non-scaling-stroke"></circle></svg>
+          <b style="display: block; font-weight: 500; font-size: 13.5px; margin-top: 14px">Klientiem</b><p style="margin: 8px 0 0; font-size: 13px; color: #36494C">Speciālisti pēc pakalpojuma, vietas un pārbaudīta statusa. Skaidra informācija par procedūrām.</p></div>
+        <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0C2D35" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M9 8h6M9 12h6M9 16h3"></path></svg>
+          <b style="display: block; font-weight: 500; font-size: 13.5px; margin-top: 14px">Speciālistiem</b><p style="margin: 8px 0 0; font-size: 13px; color: #36494C">Profesionāls profils, jauni klienti, kursi un sadarbība ar kolēģiem.</p></div>
+        <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0C2D35" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5"></path></svg>
+          <b style="display: block; font-weight: 500; font-size: 13.5px; margin-top: 14px">Organizācijām</b><p style="margin: 8px 0 0; font-size: 13px; color: #36494C">Skolas, asociācijas un piegādātāji tur, kur ir viņu auditorija.</p></div>
+      </div>
+    </div>
+    <div style="flex: 1 1 520px; min-width: 0; display: flex; gap: 12px; align-items: center">
+      <div style="flex: 1; display: flex; flex-direction: column; gap: 12px">
+        <div style="padding: 24px; min-height: 270px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; background-color: #F1ECE3">
+          <p style="margin: 0; font-family: 'Source Serif 4', serif; font-size: 23px; line-height: 1.25">“Tava pieredze ir <em style="font-style: italic">vērtība</em>. PROFAMAP palīdz to ieraudzīt citiem.”</p>
+          <a href="#" style="align-self: flex-start; font-size: 13px; font-weight: 500; padding: 11px 16px; border-radius: 8px; background: #0C2D35; color: #FAF8F4">Pārņemt savu profilu</a>
+        </div>
+        <div style="min-height: 150px; background: #0C2D35; color: #FAF8F4; padding: 20px 22px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 14px">
+          <div style="display: flex; align-items: center; gap: 10px"><img src="assets/89e0e893e80026df54e15e1232dc7bf5.svg" alt="" style="width: 16px; height: auto; display: block"><span style="font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #D9C08A">Kopiena kartē</span></div>
+          <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap">
+            <p style="margin: 0; font-size: 13px; line-height: 1.45; color: rgba(250,248,244,0.85)"><b style="display: block; font-family: 'Source Serif 4', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.1; color: #FAF8F4">4232</b>speciālisti un 1007 organizācijas</p>
+            <div style="display: flex" aria-hidden="true"><span style="width: 30px; height: 30px; border-radius: 50%; border: 2px solid #0C2D35; background: #E7DCCB; color: #0C2D35; display: grid; place-items: center; font-size: 10.5px; margin-left: 0px">LO</span><span style="width: 30px; height: 30px; border-radius: 50%; border: 2px solid #0C2D35; background: #B08A3E; color: #FAF8F4; display: grid; place-items: center; font-size: 10.5px; margin-left: -8px">MK</span><span style="width: 30px; height: 30px; border-radius: 50%; border: 2px solid #0C2D35; background: #4467A8; color: #FAF8F4; display: grid; place-items: center; font-size: 10.5px; margin-left: -8px">AS</span><span style="width: 30px; height: 30px; border-radius: 50%; border: 2px solid #0C2D35; background: #FAF8F4; color: #0C2D35; display: grid; place-items: center; font-size: 10.5px; margin-left: -8px">+</span></div>
+          </div>
+        </div>
+      </div>
+      <figure style="flex: 1; margin: 0; position: relative">
+        <img src="assets/a77b8caac161eebb0b6c293e7f45fe80.jpg" alt="Inga Rasuma, PROFAMAP dibinātāja" style="display: block; width: 100%; aspect-ratio: 3 / 4.2; object-fit: cover; object-position: 50% 30%">
+        <figcaption style="position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(251,248,243,0.94); padding: 10px 12px; font-size: 12.5px"><b style="font-weight: 500; display: block">Inga Rasuma</b><span style="color: #566A6D">PROFAMAP dibinātāja</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- TRUST: accent card -->
+  <section style="max-width: 1180px; margin: 0 auto; padding: 100px 24px 100px">
+    <div style="display: flex; flex-wrap: wrap; min-height: 600px">
+      <div style="flex: 1 1 420px; min-height: 440px; position: relative; background: #E7DCCB"><img src="assets/771438d12cf78e2ef477cbd9063673a5.jpg" alt="Kosmetoloģe veic sejas procedūru kabinetā" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 60%"></div>
+      <div style="flex: 1 1 420px; background: #0C2D35 url(assets/16a83f51de001364c3828a43c394308c.jpg) center / cover no-repeat; color: #FAF8F4; padding: 56px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center">
+        <h2 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: clamp(32px, 3.2vw, 44px); line-height: 1.08">Uzticība, ko var pārbaudīt.</h2>
+        <p style="margin: 20px 0 0; font-size: 16px; color: rgba(250,248,244,0.82); max-width: 46ch">Katrā profilā redzams, kas ir apstiprināts: reģistrs, kvalifikācija, identitāte. Klients pats izvēlas, pēc kā meklēt. Darbu foto ir īsti, bez mākslīgā intelekta un maldinošas apstrādes.</p>
+        <figure style="margin: 52px 0 0; display: flex; gap: 20px; align-items: flex-start">
+          <img src="assets/751265e9299d72d4337163d55ba55ddb.jpg" alt="Liene Ozola" style="width: 110px; height: 140px; flex: none; object-fit: cover; display: block">
+          <div style="min-width: 0">
+            <p style="margin: 0; color: #D9C08A; font-size: 13px; letter-spacing: 0.1em" aria-label="5 no 5">★★★★★</p>
+            <blockquote style="margin: 10px 0 0; font-size: 16px; font-weight: 500">“Klienti mani atrod pēc reģistra statusa.”</blockquote>
+            <p style="margin: 8px 0 0; font-size: 13px; color: rgba(250,248,244,0.78); max-width: 40ch">Agrāk visu darīja tikai Instagram. Tagad profils pats parāda manu kvalifikāciju, un pie manis nāk klienti, kas meklē tieši to.</p>
+            <figcaption style="margin-top: 12px; font-size: 13px"><b style="font-weight: 500">Liene Ozola</b> <span style="color: rgba(250,248,244,0.65)">· kosmetoloģe, Rīga</span></figcaption>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section style="background: #F1ECE3">
+  <div style="max-width: 1180px; margin: 0 auto; padding: 100px 24px 110px; text-align: center">
+    <h2 style="margin: 0 auto; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: clamp(30px, 2.8vw, 38px); line-height: 1.12; max-width: 18ch">Kopā ar tiem, kas veido nozari</h2>
+    <p style="margin: 14px auto 0; font-size: 13.5px; color: #36494C; max-width: 60ch">Asociācijas un mācību iestādes ir mūsu partneri: kopā mēs nododam aktuālu, profesionāli pamatotu informāciju speciālistiem un klientiem.</p>
+    <p style="margin: 48px 0 14px; font-family: 'Source Serif 4', serif; font-size: 18px">Asociācijas un mācību iestādes</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); border-top: 1px solid #D6CAB6; border-bottom: 1px solid #D6CAB6">
+      <span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="font-family: 'DM Serif Display', serif; font-size: 17px; line-height: 1.05; text-align: center; ">Baltijas Estētikas<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">akadēmija</span></span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="font-family: 'Josefin Sans', sans-serif; font-size: 14px; line-height: 1.05; text-align: center; font-weight: 600; letter-spacing: 0.14em">PMU MEISTARU<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">ģilde</span></span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="display: flex; align-items: center; gap: 7px; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 14px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="5"></circle><circle cx="15" cy="15" r="5"></circle></svg>Masieru kopiena</span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="font-family: Syne, sans-serif; font-size: 20px; line-height: 1.05; text-align: center; font-weight: 700; letter-spacing: 0.1em">FORMA<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">akadēmija</span></span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; line-height: 1.05; text-align: center; font-style: italic; font-weight: 500">Smaids+<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">zobu higiēnas biedrība</span></span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 0"><span style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; line-height: 1.05; text-align: center; font-weight: 500">Prakse<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">mācību centrs</span></span></span>
+    </div>
+    <p style="margin: 40px 0 14px; font-family: 'Source Serif 4', serif; font-size: 18px">Produkcija un aprīkojums</p>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); border-top: 1px solid #D6CAB6; border-bottom: 1px solid #D6CAB6">
+      <span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="font-family: 'Josefin Sans', sans-serif; font-size: 16px; line-height: 1.05; text-align: center; font-weight: 600; letter-spacing: 0.22em">AQUADERM<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">lab</span></span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="display: flex; align-items: center; gap: 6px; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 16px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"></path></svg>MedTools Baltic</span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="font-family: Italiana, serif; font-size: 28px; line-height: 1.05; text-align: center; ">lūma<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">cosmetics</span></span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="font-family: 'DM Serif Display', serif; font-size: 18px; line-height: 1.05; text-align: center; ">Nordic Spa<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">supply</span></span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 1px solid #D6CAB6"><span style="font-family: Montserrat, sans-serif; font-size: 15px; line-height: 1.05; text-align: center; font-weight: 700; letter-spacing: 0.08em">SILVA PRO<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">professional care</span></span></span><span style="display: grid; place-items: center; min-height: 76px; padding: 14px 10px; color: #45585B; border-right: 0"><span style="font-family: Syne, sans-serif; font-size: 20px; line-height: 1.05; text-align: center; font-weight: 700">klinto<span style="display: block; font-family: Inter, sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; margin-top: 4px; opacity: .8">equipment</span></span></span>
+    </div>
+    <div style="max-width: 952px; margin: 80px auto 0; text-align: left">
+    <div style="background: #0C2D35 url(assets/16a83f51de001364c3828a43c394308c.jpg) center / cover no-repeat; color: #FAF8F4; padding: 34px 36px; display: flex; justify-content: space-between; align-items: center; gap: 28px; flex-wrap: wrap">
+        <div style="flex: 1 1 340px">
+          <h2 style="margin: 0; font-family: 'Source Serif 4', serif; font-weight: 400; font-size: 28px">Balstīts uz oficiāliem datiem</h2>
+          <p style="margin: 10px 0 0; font-size: 13px; color: rgba(250,248,244,0.82); max-width: 50ch">Profili balstīti uz Veselības inspekcijas reģistra datiem. Darbu foto ir īsti, bez MI ģenerācijas un maldinošas apstrādes.</p>
+        </div>
+        <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding-left: 28px; border-left: 1px solid rgba(250,248,244,0.2)">
+          <span style="font-size: 10.5px; letter-spacing: 0.12em; text-transform: uppercase; color: #D9C08A">Datu avots: publiskais reģistrs</span>
+          <img src="assets/ea59e10b91bfa3c30f9b783305122f73.png" alt="Veselības inspekcija" style="display: block; width: 236px; height: auto">
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
+
+</div>
+
+
+<script>
+const app={state:{},setState(p){Object.assign(this.state,p);render();}};
+app.state={ tab: 0, place: 0, st: 0 };
+  app.renderVals=function() {
+    const data = [
+      { label: 'Klientiem', text: 'Atrodi speciālistu pēc pakalpojuma, vietas un pārbaudīta statusa. Uzzini vairāk par procedūrām un pieņem pārdomātu lēmumu.', cta: 'Meklēt kartē' },
+      { label: 'Speciālistiem', text: 'Profesionāls profils, jauni klienti, kursi un sadarbība. Nav jābūt slavenam, lai pievienotos: PROFAMAP palīdz kļūt pamanāmam.', cta: 'Pārņemt savu profilu' },
+      { label: 'Organizācijām', text: 'Mācību iestādes, asociācijas un piegādātāji sasniedz savu profesionālo auditoriju un atrod jaunus partnerus Latvijā un ārpus tās.', cta: 'Kļūt par partneri' }
+    ];
+    const tab = app.state.tab;
+    const S = {
+      vi: { status: 'Reģistrā (VI)', badgeBg: '#0C2D35', badgeFg: '#FAF8F4' },
+      kv: { status: 'Kvalificēts', badgeBg: '#F3E9D2', badgeFg: '#6B5320' },
+      no: { status: 'Bez apstiprinājuma', badgeBg: '#EDF0EF', badgeFg: '#4A5060' },
+      st: { status: 'Students', badgeBg: '#F1ECE3', badgeFg: '#36494C' },
+      mc: { status: 'Meistarklase · 22.07', badgeBg: '#F1E6DA', badgeFg: '#6E4520' }
+    };
+    const raw = [
+      { ini: 'LV', name: 'Laura V.', what: 'Biorevitalizācija · Centrs', dist: '0,8 km', x: '56%', y: '40%', s: 'vi', k: 'solo' },
+      { ini: 'MK', name: 'Mārtiņš K.', what: 'Sporta masāža · Āgenskalns', dist: '2,4 km', x: '24%', y: '66%', s: 'kv', k: 'solo' },
+      { ini: 'DZ', name: 'Dzintara Zobi', what: 'Zobārstniecības prakse · Teika', dist: '3,1 km', x: '80%', y: '24%', s: 'vi', k: 'org' },
+      { ini: 'KA', name: 'KALNS hair studio', what: 'Frizētava · Purvciems', dist: '4,0 km', x: '88%', y: '62%', s: 'no', k: 'org' },
+      { ini: 'AS', name: 'Anna S.', what: 'Mikropigmentācija · Centrs', dist: '1,2 km', x: '44%', y: '52%', s: 'st', k: 'solo' },
+      { ini: 'BA', name: 'Mikropigmentācijas meistarklase', what: 'Baltijas Estētikas akadēmija · Centrs', dist: '1,5 km', x: '64%', y: '58%', s: 'mc', k: 'mc' }
+    ];
+    const place = app.state.place;
+    const places = raw.map((r, i) => {
+      const on = i === place;
+      return Object.assign({}, r, S[r.s], {
+        active: on, z: on ? 5 : 1,
+        rowBg: on ? '#F1ECE3' : 'transparent',
+        pinFill: on ? '#0C2D35' : '#3A4868', dot: on ? '#B08A3E' : '#FAF8F4',
+        pinW: on ? 42 : 30, pinH: on ? 50 : 36, pinSrc: r.k === 'org' ? 'assets/c13f460da572773266f2541e5ca8833a.svg' : r.k === 'mc' ? 'assets/f1703b5af9217f4806f6905a004eee96.svg' : 'assets/e1a925ea79cafd717a020706e9686ec0.svg',
+        pick: () => app.setState({ place: i })
+      });
+    });
+    const stData = [
+      { label: 'Reģistrēts Inspekcijā', text: 'Speciālists ir Veselības inspekcijas publiskajā reģistrā. Dati nāk no oficiālā avota un tiek regulāri atjaunoti.' },
+      { label: 'Kvalificēts', text: 'Profesionālā kvalifikācija apstiprināta ar dokumentiem, bet reģistrācija Inspekcijā nav nepieciešama vai vēl nav apstiprināta.' },
+      { label: 'Bez apstiprinājuma', text: 'Profils ir aktīvs, bet kvalifikācija vēl nav pārbaudīta. Klients to redz uzreiz un izvēlas pats.' },
+      { label: 'Students', text: 'Nākamie speciālisti, kas mācās un krāj pieredzi. Lieliska iespēja sākt un augt kopā ar kopienu.' }
+    ];
+    const stI = app.state.st;
+    return {
+      statuses: stData.map((d, i) => ({ label: d.label, color: i === stI ? '#FAF8F4' : 'rgba(250,248,244,0.42)', pick: () => app.setState({ st: i }) })),
+      statusText: stData[stI].text,
+      places,
+      tabs: data.map((d, i) => ({ label: d.label, color: i === tab ? '#FAF8F4' : 'rgba(250,248,244,0.45)', pick: () => app.setState({ tab: i }) })),
+      text: data[tab].text,
+      cta: data[tab].cta
+    };
+  }
+
+const TPL=[(pl,i)=>`
+          <button type="button" data-pick="${i}" style="all: unset; cursor: pointer; display: flex; gap: 12px; align-items: center; padding: 12px; border-radius: 12px; background: ${pl.rowBg}">
+            <span style="width: 42px; height: 42px; flex: none; border-radius: 50%; background: #E7DCCB; display: grid; place-items: center; font-size: 13px">${pl.ini}</span>
+            <span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+              <b style="font-weight: 500; font-size: 14px">${pl.name}</b>
+              <span style="font-size: 12.5px; color: #566A6D">${pl.what}</span>
+              <span style="align-self: flex-start; margin-top: 4px; font-size: 11px; padding: 2px 8px; border-radius: 999px; background: ${pl.badgeBg}; color: ${pl.badgeFg}">${pl.status}</span>
+            </span>
+            <span style="font-size: 12px; color: #566A6D; flex: none">${pl.dist}</span>
+          </button>
+        `,
+(pl,i)=>`
+          <div style="position: absolute; left: ${pl.x}; top: ${pl.y}; transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center; z-index: ${pl.z}">
+            ${pl.active?`
+              <div style="margin-bottom: 8px; width: 220px; background: #FFFFFF; border-radius: 14px; padding: 12px 14px; box-shadow: 0 14px 30px rgba(12,45,53,0.2); font-size: 12.5px">
+                <b style="display: block; font-weight: 500; font-size: 14px">${pl.name}</b>
+                <span style="color: #566A6D">${pl.what}</span>
+                <span style="display: flex; justify-content: space-between; align-items: center; margin-top: 10px">
+                  <span style="font-size: 11px; padding: 2px 8px; border-radius: 999px; background: ${pl.badgeBg}; color: ${pl.badgeFg}">${pl.status}</span>
+                  <a href="#" style="font-weight: 500; font-size: 12.5px">Skatīt profilu →</a>
+                </span>
+              </div>
+            `:""}
+            <button type="button" data-pick="${i}" aria-label="${pl.name}" style="all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; width: 44px; height: 56px">
+              <img src="${pl.pinSrc}" alt="" style="display: block; width: ${pl.pinW}px; height: auto; position: relative; z-index: 1"><span aria-hidden="true" style="display: block; width: 16px; height: 5px; margin-top: -3px; border-radius: 50%; background: radial-gradient(closest-side, rgba(10,38,44,0.38), rgba(10,38,44,0))"></span>
+            </button>
+          </div>
+        `];
+function render(){
+  const v=app.renderVals();
+  document.querySelectorAll('[data-loop]').forEach(el=>{
+    const t=TPL[+el.dataset.loop];
+    el.innerHTML=v.places.map((pl,i)=>t(pl,i)).join('');
+  });
+  document.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>v.places[+b.dataset.pick].pick());
+  if(v.carX!==undefined){
+    document.querySelectorAll('[data-car]').forEach(e=>e.style.transform='translateX('+v.carX+')');
+    document.querySelectorAll('[data-op="prev"]').forEach(e=>e.style.opacity=v.prevOp);
+    document.querySelectorAll('[data-op="next"]').forEach(e=>e.style.opacity=v.nextOp);
+    document.querySelectorAll('[data-act="prev"]').forEach(e=>e.onclick=v.prev);
+    document.querySelectorAll('[data-act="next"]').forEach(e=>e.onclick=v.next);
+  }
+}
+render();
+</script>
+</body>
+</html>
